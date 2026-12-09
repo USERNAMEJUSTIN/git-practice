@@ -1,3 +1,4 @@
+# Team greeting app
 print('Hello, team')
 
 def greet(name):
