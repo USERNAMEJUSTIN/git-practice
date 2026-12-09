@@ -1,5 +1,5 @@
 # Team greeting app
-print('Hello, team')
+print('Hello, class')
 
 def greet(name):
     return f"Hello, {name}! Welcome to the team."
